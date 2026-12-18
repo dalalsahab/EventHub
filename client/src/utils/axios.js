@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const baseUrl = process.env.BASE_URL;
+const baseUrl = import.meta.env.VITE_API_URL || "/api";
 
 const api = axios.create({
     baseURL: baseUrl,
